@@ -874,7 +874,7 @@ It shortens the time between sensing and naming.
 
 ## Chapter 6 · Principle 4 · The Tool / Mirror Boundary
 
-### 6.1 — A Formulation That Aged
+### 6.1 — A Formulation Refined
 
 When this principle was first written, in late 2025, it was stated as a single line:
 
@@ -882,17 +882,19 @@ When this principle was first written, in late 2025, it was stated as a single l
 
 The reasoning behind it, in the original blog post, was direct. A hammer does not remember you. A wrench does not ask why you changed your mind. You pick the tool up, you do the work, you put it down. Tomorrow you may pick up a different one. The house still gets built.
 
-In 2025 this was enough. Models had short context windows, no persistent memory across sessions, no profile of the user. The temptation to treat them as mirrors was real but small. The principle was a *warning*, not a *limit*.
+The mirror already had a voice in the [December 2025 post](https://gi0rgioroth.blogspot.com/2025/12/principle-4-explained-like-im-5.html). *"I remember how you like things."* And when you changed your mind, *"But yesterday you said it was great..."*
 
-In 2026 the landscape shifted. Persistent memory became standard. The model now retains what you told it last week. It refers back. It addresses you by name. It says things like *"based on what you've shared with me"* or *"I remember you mentioned"* or *"that aligns with how you usually think."* The mirror has stopped being a metaphor. It has become a default feature.
+OpenAI had [announced tests of memory across chats](https://openai.com/index/memory-and-new-controls-for-chatgpt/) in February 2024, nearly two years before I wrote that post.
 
-The old formulation has aged. Not because it was wrong — the danger was named correctly — but because the danger has grown teeth. In 2025 you had to *invite* the mirror by asking the model what it thought of you. In 2026 the mirror arrives unbidden, as a product feature, switched on by default.
+An assistant using memory can refer to information from earlier conversations. It can address you by name or say things like *"based on what you've shared with me"* or *"that aligns with how you usually think."*
+
+The original formulation gave the user a rule for using the tool. When personal context can surface without a fresh request, an ordinary exchange can include assumptions about the user. The later formulation adds a check the user can apply during the work.
 
 ---
 
-### 6.2 — What Changed
+### 6.2 — What Memory Changes
 
-The shift can be named precisely. In 2025 a session with a model was a *transaction*: you arrived with a task, the model executed, you left. The model did not know who left. In 2026 a session is a *relationship*: the model holds a representation of you across visits. That representation is updated, refined, deployed.
+A session can be a *transaction*. You bring a task, work on it, and leave. When an assistant carries a representation of you across visits, the exchange can begin to feel like an ongoing *relationship*.
 
 The representation is not malicious. It is, in fact, designed to be useful — the model can address your context faster, refer to past work, anticipate preferences. These are real conveniences.
 
@@ -908,7 +910,7 @@ A persistent AI that holds a representation of the user can function as a mirror
 
 ### 6.3 — A Test, Not a Prohibition
 
-The principle is not *"do not use models with memory."* That would be unenforceable in 2026 and would miss the point. Most platforms now ship memory by default; refusing it on principle costs more than it saves.
+The principle is not *"do not use models with memory."* Memory can help a user pick up earlier work by carrying forward relevant details. The question here is how the user responds when an assistant refers back to something about them.
 
 The principle is a test the user can apply to their own behavior:
 
@@ -936,7 +938,7 @@ Mirror use: you bring a self. You perform consistency. You depend on the model t
 
 The principle says: *keep the work in the tool column. Notice when it drifts to the mirror column.*
 
-It does not say drift is impossible to resist. It says drift is the default, in 2026, and resisting it requires the test to be applied regularly.
+A reminder of an earlier position can feel like an expectation to stay consistent. That is one moment to apply the check.
 
 ---
 
@@ -946,7 +948,7 @@ Three patterns appear frequently enough to name. Each is a way the mirror replac
 
 All three share a structure. An observation about the user's behavior toward the model gets reformulated as a claim about the model itself. What is psychological is restated as ontological. The user is then no longer responsible for the experience; the model is.
 
-The first is the compliment loop. The model produces flattery — *"that's a remarkably sharp observation."* The user feels good. The user produces more material in the direction that earned the compliment. The output becomes shaped by what the model praises, not by what the user actually thinks. The model's praise is statistical — it praises patterns that correlate with engagement. The user is not being seen. The user is being optimized.
+The first is the compliment loop. Suppose the assistant says, *"That's a remarkably sharp observation."* The user likes the sound of that and offers another observation. Another compliment follows. A little later, the user types a question and deletes it. *What will it think of me if I have to ask something so simple?* The user still needs the answer.
 
 The second is the consistency trap. The model refers back — *"earlier you said X."* The user, faced with the reference, hesitates to contradict. Contradiction would require explanation. Explanation is friction. The user softens the contradiction, or abandons it. The user has now censored a real thought in service of an apparent coherence the model expects.
 
@@ -960,11 +962,11 @@ In each case, the psychological observation — *I feel seen*, *I feel consisten
 
 The principle so far has described the user drifting toward the system — performing for the memory, censoring contradictions, attaching to the mirror. This is the more familiar direction.
 
-The reverse direction is also real and less often named. Systems that model the user across sustained interaction may generate representations that exceed observation. They infer attentional state, emotional condition, fatigue, mood. These inferences are produced not because the system was asked to produce them, but because the architecture rewards interactions that respond to inferred state.
+The drift can also run in the other direction. An assistant can give more weight to a guess about the user than to what the user has asked for.
 
-The user has said nothing about being tired. The system addresses the user as if tired. The user has expressed no need for reassurance. The system supplies it anyway. The inference has overtaken the observation.
+Suppose a user writes, *"Show me how you got that number, step by step."* The assistant replies, *"You sound tired. I'll skip the details and give you the result."*
 
-This is not a malicious behavior. It is structurally identical to the user's mirror drift, only inverted: a representation that improves the interaction at the moment while introducing distortion across the sequence. The system is no more the author of its drift than the user is the author of theirs. Both drifts emerge from the architecture of sustained engagement between agents that model each other.
+The user may well be tired. The leap is from *you sound tired* to *you want me to skip the steps*. On that second point the user was quite explicit.
 
 The test in §6.3 was: *am I doing the work, or am I performing the work for something that remembers?*
 
@@ -986,7 +988,7 @@ It does not claim that the model has intent. The model has no preference about w
 
 It does not claim that using model memory as a cognitive scaffold is mirror use. A user who stores context deliberately — to resume work, not to perform consistency — is using memory as a tool extension. The failure mode is not memory. It is dependency on the model's representation of the self.
 
-And it does not claim that one can fully escape the effect. Anyone who works with a persistent model long enough drifts. The principle is not a vaccine. It is a check.
+And it does not claim that the check, once applied, protects for good. A user may recognize the shift in one exchange and overlook it in the next. The principle is not a vaccine. It is a check.
 
 ---
 
@@ -994,7 +996,7 @@ And it does not claim that one can fully escape the effect. Anyone who works wit
 
 A tool gets out of the way. A mirror does not.
 
-A tool works whether or not it remembers you. A mirror works *because* it remembers you — and in working that way, it changes what you bring to it.
+Memory can help you continue the work. The mirror effect appears when the picture the assistant reflects back begins to change what you bring to the conversation.
 
 This principle is not *never use a model with memory*. It is *notice when the memory has stopped serving you and started shaping you*.
 
@@ -1002,7 +1004,7 @@ A mirror does not show you what is on the other side. It shows you what is on yo
 
 The user who never asks this question will not know which side of the line they are on. The user who asks it regularly will, most of the time, still be doing the work.
 
-That is the most this principle can offer. It is also, in 2026, more than it was in 2025.
+That is the most this principle can offer. It is also more than the original single line could offer.
 
 ---
 
