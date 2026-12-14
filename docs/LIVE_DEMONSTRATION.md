@@ -1,3 +1,6 @@
+***Status note (December 2026). Historical record from January 2026, kept unchanged. It is a single uncontrolled conversation, not a controlled experiment. The transcript is abridged: four passages are omitted and marked. The model's statements about its own memory are self-reports, not evidence; the session also used Grok's web and X search.***
+
+---
 
 **Primary Evidence (Full Conversation Transcript):**
 → **[View the complete Grok conversation →](https://x.com/i/grok/share/Sud8QBYWE1XuFi2nGwxeT9XGf)**
