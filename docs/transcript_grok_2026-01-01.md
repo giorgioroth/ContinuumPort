@@ -1,5 +1,9 @@
 # Full Transcript – Grok Conversation (January 1, 2026)
 
+***Status note (December 2026). This transcript is abridged: four passages (the two CP-Core containers, the reassessment after the examples folder, and the self-comparison) are omitted and marked below. The header's "complete, unedited" statement is incorrect and is kept only as part of the historical record.***
+
+---
+
 **Date:** January 1, 2026  
 **Model:** Grok (xAI)  
 **Purpose:** Live demonstration of ContinuumPort principles in action  
