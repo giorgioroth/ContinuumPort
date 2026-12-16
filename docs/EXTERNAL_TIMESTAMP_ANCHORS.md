@@ -4,7 +4,7 @@ This document lists timestamps for this repository and related work that were se
 
 These anchors support timeline claims made elsewhere in this repository (see `docs/REGEN_ENGINE_BEHAVIORAL_VALIDATION_REPORT.md` and `AI_Architectural_Thinking.md`). They establish existence, timing, and public availability. They do not establish authorship, correctness, or originality on their own.
 
-*Last updated: 2026-10-10.*
+*Last updated: 2026-12-16.*
 
 ## Repository history note
 
@@ -52,6 +52,7 @@ git log --format="%H %cn %cI" | head
 | 2026-08-31 18:37:23 | Raw `AI_Architectural_Thinking.md` from `main`. Per the signed history, the expected content is the version last changed in commit `f3ff21d` (2026-08-08): SHA-256 `1f3b05770fca657c5135d4c71322d288244ac636221f2dcd2c1f948c3199c133`, 408,583 bytes. **Verified 2026-10-10: the archived bytes match this hash exactly.** | [Wayback capture](https://web.archive.org/web/20260831183723/https://raw.githubusercontent.com/giorgioroth/ContinuumPort/main/AI_Architectural_Thinking.md) |
 | 2026-08-31 19:03:33 | Blame view of `AI_Architectural_Thinking.md`. Rendered GitHub view: confirm that the capture displays content. | [Wayback capture](https://web.archive.org/web/20260831190333/https://github.com/giorgioroth/ContinuumPort/blame/main/AI_Architectural_Thinking.md) |
 | 2026-08-31 18:37:15 | Blame view of `5. WHERE_REGEN_ENGINE_BELONGS.md`. Rendered GitHub view: confirm that the capture displays content. | [Wayback capture](https://web.archive.org/web/20260831183715/https://github.com/giorgioroth/ContinuumPort/blame/main/5.%20WHERE_REGEN_ENGINE_BELONGS.md) |
+| 2026-12-16 06:33:38 | Raw `docs/essay/Why_ContinuumPort_Does_Not_Track_Time.md` at commit `94fdf9b` (GitHub web-flow commit, 2026-02-10 18:39:47 UTC). Expected SHA-256 `9ea6d6deb6e6e00a5ac42f4e11dba014b7735052e4b0c2caab8dd6765ed6294c`, 4,748 bytes. **Verified 2026-12-16: the archived bytes match this hash exactly.** The capture establishes public availability no later than its date; the February date rests on the signed commit. | [Wayback capture](https://web.archive.org/web/20261216063338/https://raw.githubusercontent.com/giorgioroth/ContinuumPort/94fdf9b4ec12f8585c46ad0a3f9bf4600c4c8980/docs/essay/Why_ContinuumPort_Does_Not_Track_Time.md) |
 
 To reproduce a hash, download the original bytes by adding `id_` after the timestamp, then hash the file:
 
@@ -66,13 +67,23 @@ These timestamps are recorded by the registries. They attest the title and creat
 | DOI | Short title | Registry | Created (UTC) |
 | --- | --- | --- | --- |
 | `10.2139/ssrn.6271360` | Structural Bifurcation in Adaptive AI Systems | Crossref | 2026-03-13 18:02:42 |
+| `10.17605/OSF.IO/AZEC2` | Execution Control in Persistent AI Systems (OSF registration) | DataCite | 2026-04-25 21:25:26 |
 | `10.17605/OSF.IO/B8SGR` | Trajectory Integrity in Persistent AI Systems | DataCite | 2026-04-28 18:08:59 |
 | `10.17605/OSF.IO/M8YBN` | Epistemic admissibility in persistent conversational systems | DataCite | 2026-05-17 10:16:48 |
 | `10.17605/OSF.IO/QWF8A` | Execution authority revocation under epistemic divergence | DataCite | 2026-05-18 04:45:44 |
 | `10.17605/OSF.IO/W7Q9N` | Adversarial execution governance | DataCite | 2026-05-19 18:01:47 |
 | `10.2139/ssrn.6533358` | Execution Control in Persistent AI Systems | Crossref | 2026-07-29 13:18:16 |
+| `10.2139/ssrn.7295418` | Evidence That Does Not Reach the Claim (self-audit) | Crossref | 2026-08-18 05:28:41 |
 
 Verify through `https://api.datacite.org/dois/<DOI>` and `https://api.crossref.org/works/<DOI>`. All records link the author to ORCID `0009-0006-0616-7241`.
+
+## 5. Private repository commitments
+
+Some work is kept in a private repository. For it, this document records only a SHA-256 commitment: the hash of the repository's manifest, which lists the SHA-256 of every file. The commitment discloses no content. Its date is attested by the GitHub-signed commit that adds the row. Once the manifest and the files are disclosed, anyone can check that they existed no later than that date.
+
+| Date | Commitment | Scope |
+| --- | --- | --- |
+| 2026-12-16 | SHA-256 of `MANIFEST.sha256` in the private book repository at commit `f285f14e74fc41c78aa83488747f2da527ad11e6`: `ce04573208d69bcfad26e5f6ee2cc9761e6f60d7be67a5b4fbd944ba87266d67` | Covers the 76 files listed in that manifest, including the Galileo image; content undisclosed. Establishes existence no later than the GitHub-signed commit that adds this row, once the manifest and files are disclosed. |
 
 ## What does not count as an anchor
 
@@ -95,5 +106,6 @@ For a given milestone, the strongest combination is a signed commit (what and wh
 - **DKIM-signed email from GitHub**: GitHub reported this event at this time. The signature covers the date, the subject, and the body.
 - **DOI registration (DataCite, Crossref)**: a work with this title and creator was registered at this time.
 - **Preprint platform metadata (SSRN, OSF)**: the platform's own record of deposit and availability. Submission and public-availability dates can differ and should be stated separately.
+- **Hash commitment**: a file whose SHA-256 matches the published hash existed no later than the commit that published it. It establishes nothing until the file is disclosed.
 
-No single type establishes content, authorship, timing, and public disclosure at once. Where two independent types agree on the same event, the timeline is corroborated rather than merely asserted. Two such agreements are recorded above: the January captures bracket commit `2580485b` (timing), and the 2026-08-31 raw capture matches the GitHub-signed history byte for byte (content).
+No single type establishes content, authorship, timing, and public disclosure at once. Where two independent types agree on the same event, the timeline is corroborated rather than merely asserted. Three such agreements are recorded above: the January captures bracket commit `2580485b` (timing), the 2026-08-31 raw capture matches the GitHub-signed history byte for byte (content), and the 2026-12-16 raw capture matches the essay committed in `94fdf9b` byte for byte (content).
