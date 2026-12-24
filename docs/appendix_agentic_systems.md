@@ -1,7 +1,7 @@
 # On the Failure of Structural Invariants in Unconstrained Agentic Systems
 
 *Based on the formal model from "On Structural Admission of Partial State Corruption
-in Unconstrained Persistent Systems" — JAIR submission 22761*
+in Unconstrained Persistent Systems"*
 
 *Giorgio Roth, 2026 — [osf.io/b8sgr](https://osf.io/b8sgr/overview) — github.com/giorgioroth/ContinuumPort*
 
