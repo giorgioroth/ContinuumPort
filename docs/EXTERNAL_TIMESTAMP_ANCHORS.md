@@ -4,7 +4,7 @@ This document lists timestamps for this repository and related work that were se
 
 These anchors support timeline claims made elsewhere in this repository (see `docs/REGEN_ENGINE_BEHAVIORAL_VALIDATION_REPORT.md` and `AI_Architectural_Thinking.md`). They establish existence, timing, and public availability. They do not establish authorship, correctness, or originality on their own.
 
-*Last updated: 2026-12-16.*
+*Last updated: 2026-12-30.*
 
 ## Repository history note
 
@@ -16,7 +16,7 @@ The original repository `giorgioroth/continuumport` was deleted by its owner and
 | --- | --- | --- |
 | 2025-11-29 20:59:43 | `github.com`, DKIM selector `pf2023` | Push to `giorgioroth/continuumport`, branch `main`, commit `fa803e27b49560636531eeb88b1e37c91eb469e6`, modifying `README.md` ("Revise README notes and strategic alignment section") |
 
-The body hash and the RSA-SHA256 signature were verified on 2026-10-10 against the key GitHub publishes in DNS for `pf2023._domainkey.github.com`. The original message (SHA-256 `e7dcbdf8b024b3884310e567aff2f510032ff1d04df487c9c086b82a0f7f64a4`) is retained by the author and can be provided for independent verification. This is the earliest verified anchor. It shows that the repository existed and that `README.md` was changed. It does not show what `README.md` contained.
+The body hash and the RSA-SHA256 signature were verified on 2026-10-10 against the key GitHub publishes in DNS for `pf2023._domainkey.github.com`. The original message (SHA-256 `e7dcbdf8b024b3884310e567aff2f510032ff1d04df487c9c086b82a0f7f64a4`) and both public keys are available at the [Internet Archive](https://archive.org/details/continuumport-github-push-notification-2025-11-29). The message also carries an ARC seal from `google.com` (selector `arc-20240605`, same timestamp) recording `dkim=pass` for GitHub's signature on receipt. Both signatures were verified on 2026-12-30 with dkimpy 1.1.8. This is the earliest verified anchor. It shows that the repository existed and that `README.md` was changed. It does not show what `README.md` contained or whether the repository was public.
 
 ## 2. GitHub-signed commit history
 
@@ -46,7 +46,7 @@ git log --format="%H %cn %cI" | head
 
 | Capture (UTC) | What it shows | Archive link |
 | --- | --- | --- |
-| 2026-01-08 00:31:33 | Repository page at 149 commits. In the signed history at that time, the terms "execution geometry", "admissibility" and "fail-closed" do not yet occur; "Regen" occurs 121 times and "invariant" 3 times. | [Wayback capture](https://web.archive.org/web/20260108003133/https://github.com/giorgioroth/ContinuumPort) |
+| 2026-01-08 00:31:33 | Repository page at 149 commits. In the signed history at that time, the terms "execution geometry", "admissibility" and "fail-closed" do not yet occur; "Regen" occurs on 121 lines (132 occurrences, case-insensitive) and "invariant" 3 times. | [Wayback capture](https://web.archive.org/web/20260108003133/https://github.com/giorgioroth/ContinuumPort) |
 | 2026-01-08 01:31:39 | Repository page. Original HTML (`id_`) SHA-256: `679D9DD8751DA3C5011046681D954D30AFFC493C2D296C908A012E5129E5B0C5`. Contains "Proprietary Regen engine" and "Only intention and working state are portable"; does not contain "Author Absence Invariance". | [Wayback capture](https://web.archive.org/web/20260108013139/https://github.com/giorgioroth/ContinuumPort) |
 | 2026-01-30 09:43:46 | Repository page at 207 commits. Original HTML (`id_`) SHA-256: `5ECBCF3598CC1E66C974847B61C8477D6BB142D5408BFB343410ED848D5FE834`. Between the January captures, 58 commits were made and `README.md` changed 15 times, including the addition of "Author Absence Invariance" on 2026-01-18. | [Wayback capture](https://web.archive.org/web/20260130094346/https://github.com/giorgioroth/ContinuumPort) |
 | 2026-08-31 18:37:23 | Raw `AI_Architectural_Thinking.md` from `main`. Per the signed history, the expected content is the version last changed in commit `f3ff21d` (2026-08-08): SHA-256 `1f3b05770fca657c5135d4c71322d288244ac636221f2dcd2c1f948c3199c133`, 408,583 bytes. **Verified 2026-10-10: the archived bytes match this hash exactly.** | [Wayback capture](https://web.archive.org/web/20260831183723/https://raw.githubusercontent.com/giorgioroth/ContinuumPort/main/AI_Architectural_Thinking.md) |
