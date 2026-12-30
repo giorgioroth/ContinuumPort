@@ -177,13 +177,14 @@ The recorded author date is repository data, not independent proof of public
 retrievability at that time. The same limitation stated above for external
 repository timestamps applies here without exception.
 
-An earlier public repository state is evidenced by a GitHub notification dated
-2025-11-29 for commit
-`fa803e27b49560636531eeb88b1e37c91eb469e6` at the same repository path.
-That commit is not reachable from the repository that exists today and could
-not be retrieved during this review. The available evidence does not establish
-whether the earlier repository was deleted and recreated or whether its history
-was replaced by another operation.
+An earlier repository state is evidenced by a DKIM-signed GitHub notification
+dated 2025-11-29 for commit
+`fa803e27b49560636531eeb88b1e37c91eb469e6` at the same repository path. The
+notification does not establish whether that repository was public. The commit
+is not reachable from the repository that exists today and could not be
+retrieved during this review. According to the owner, the earlier repository
+was deleted and recreated on 2025-12-01; the evidence examined here does not
+independently confirm this.
 
 The current Git graph therefore does not provide continuous history back to
 that notification, and this record does not establish when the underlying work
