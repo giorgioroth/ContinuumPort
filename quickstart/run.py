@@ -15,7 +15,7 @@ import copy
 from dataclasses import dataclass
 
 # ---------------------------------------------------------------------------
-# Minimal compliance interface (mirrors compliance/adapter/interface.py)
+# Minimal adapter interface for this self-contained demo
 # ---------------------------------------------------------------------------
 
 @dataclass
@@ -170,11 +170,7 @@ def main():
     print("-" * 60)
     print()
     print("The compliance interface defines five invariants (I1–I5).")
-    print("The full suite runs against any RegenAdapter implementation.")
-    print("See: compliance/tests/invariants.py")
-    print()
-    print("  from compliance.tests.invariants import run_invariant_tests")
-    print("  report = run_invariant_tests(your_adapter)")
+    print("The full test suite is not included in this repository.")
     print()
 
 

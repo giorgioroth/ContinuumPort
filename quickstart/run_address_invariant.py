@@ -125,11 +125,7 @@ def main():
     print("The action does not exist.")
     print()
     print("The compliance interface defines five invariants (I1–I5).")
-    print("The full suite runs against any RegenAdapter implementation.")
-    print("See: compliance/tests/invariants.py")
-    print()
-    print("  from compliance.tests.invariants import run_invariant_tests")
-    print("  report = run_invariant_tests(your_adapter)")
+    print("The full test suite is not included in this repository.")
 
 
 # ---------------------------------------------------------------------------
